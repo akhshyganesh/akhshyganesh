@@ -1,17 +1,17 @@
 <img src="assets/banner.svg" width="100%" alt="Hello, I'm Akhshy. AI engineer. I build in public and teach developers in Tamil.">
 
 <p align="center">
-  <a href="https://akhshy.dev"><img src="https://img.shields.io/badge/akhshy.dev-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://youtube.com/@code_with_mapla"><img src="https://img.shields.io/badge/YouTube-c4302b?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://instagram.com/code_with_mapla"><img src="https://img.shields.io/badge/Instagram-c13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://linkedin.com/in/akhshyganesh"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://x.com/akhshyganesh"><img src="https://img.shields.io/badge/X-24292f?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://akhshy.dev"><img src="assets/links/website.svg" width="19%" alt="Website: akhshy.dev"></a>
+  <a href="https://youtube.com/@code_with_mapla"><img src="assets/links/youtube.svg" width="19%" alt="YouTube: @code_with_mapla"></a>
+  <a href="https://instagram.com/code_with_mapla"><img src="assets/links/instagram.svg" width="19%" alt="Instagram: @code_with_mapla"></a>
+  <a href="https://linkedin.com/in/akhshyganesh"><img src="assets/links/linkedin.svg" width="19%" alt="LinkedIn: akhshyganesh"></a>
+  <a href="https://x.com/akhshyganesh"><img src="assets/links/x.svg" width="19%" alt="X: @akhshyganesh"></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=akhshyganesh&style=for-the-badge&color=1f6feb&label=Profile+visits" alt="Profile visits">
-  <a href="https://github.com/akhshyganesh?tab=followers"><img src="https://img.shields.io/github/followers/akhshyganesh?style=for-the-badge&color=238636&label=Followers" alt="Followers"></a>
-  <a href="https://github.com/akhshyganesh?tab=repositories"><img src="https://img.shields.io/github/stars/akhshyganesh?style=for-the-badge&color=9a6700&label=Stars&affiliations=OWNER" alt="Stars"></a>
+  <img src="https://komarev.com/ghpvc/?username=akhshyganesh&style=flat-square&color=1f6feb&label=visits" alt="Profile visits">
+  <a href="https://github.com/akhshyganesh?tab=followers"><img src="https://img.shields.io/github/followers/akhshyganesh?style=flat-square&color=1f6feb&label=followers&logo=" alt="Followers"></a>
+  <a href="https://github.com/akhshyganesh?tab=repositories"><img src="https://img.shields.io/github/stars/akhshyganesh?style=flat-square&color=1f6feb&label=stars&affiliations=OWNER&logo=" alt="Stars"></a>
 </p>
 
 ## 👋 First time here? I'm glad you came.

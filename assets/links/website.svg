@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Website: akhshy.dev">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#14263f"/></linearGradient>
+<linearGradient id="ig" gradientUnits="userSpaceOnUse" x1="2" y1="22" x2="22" y2="2"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".65" stop-color="#e1417f"/><stop offset="1" stop-color="#b15be0"/></linearGradient></defs>
+<rect x="1" y="1" width="218" height="168" rx="20" fill="url(#b)" stroke="#30363d" stroke-width="2"/>
+<g transform="translate(84 26) scale(2.17)"><g fill="none" stroke="#58a6ff" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2.6 8.6h18.8M2.6 15.4h18.8"/></g></g>
+<text x="110" y="116" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Website</text>
+<text x="110" y="142" font-size="17" fill="#9da7b3" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">akhshy.dev</text>
+<rect x="90" y="155" width="40" height="4" rx="2" fill="#58a6ff"/></svg>
